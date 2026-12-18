@@ -1,0 +1,211 @@
+/* Restaurant Dar Yasmine : style élégant, noir et or */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf5eb;
+  color: #292524;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+/* Barre de navigation (grand écran : horizontale) */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #1c1917;
+  color: #fbbf24;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  font-style: italic;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #fbbf24;
+  border-bottom: 2px solid #fbbf24;
+}
+
+/* Le bouton hamburger est caché sur grand écran */
+#bouton-menu {
+  display: none;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #fbbf24;
+  border-radius: 0.3rem;
+  background-color: transparent;
+  color: #fbbf24;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+section {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  scroll-margin-top: 4rem;
+}
+
+#accueil {
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin-bottom: 1rem;
+  color: #1c1917;
+  font-family: Georgia, serif;
+}
+
+h2 {
+  border-bottom: 2px solid #b45309;
+  display: inline-block;
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 0.3rem;
+  background-color: #b45309;
+  color: white;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background-color: #1c1917;
+}
+
+/* Carte des plats : Grid 3 colonnes */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.plat {
+  overflow: hidden;
+  border: 1px solid #d6c7a8;
+  background-color: white;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Effet au survol avec transition */
+.plat:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: 0 0.8rem 1.5rem rgba(0, 0, 0, 0.25);
+}
+
+.plat img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.plat h3,
+.plat p {
+  padding: 0 1rem;
+}
+
+.plat .prix {
+  padding-bottom: 1rem;
+  color: #b45309;
+  font-weight: bold;
+}
+
+/* Formulaire de réservation */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  max-width: 25rem;
+}
+
+input {
+  padding: 0.6rem;
+  border: 1px solid #78716c;
+  border-radius: 0.3rem;
+  font-size: 1rem;
+}
+
+#message {
+  min-height: 1.6rem;
+  font-weight: bold;
+}
+
+footer {
+  padding: 2rem 1rem;
+  background-color: #1c1917;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  color: #fbbf24;
+}
+
+/* Tablette */
+@media (max-width: 55rem) {
+  .grille {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile : menu hamburger */
+@media (max-width: 40rem) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+  #bouton-menu {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 100%;
+    padding-top: 1rem;
+  }
+
+  nav.ouvert {
+    display: flex;
+  }
+}
+
+/* Espace entre l'image et le titre du plat */
+.plat h3 {
+  padding-top: 0.8rem;
+}

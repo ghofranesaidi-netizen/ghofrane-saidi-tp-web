@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Yasmine - Restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="logo">Dar Yasmine</p>
+    <button type="button" id="bouton-menu" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <h1>La cuisine tunisienne comme à la maison</h1>
+      <p>Des plats préparés chaque jour avec des produits frais.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+    </section>
+
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="grille">
+        <article class="plat">
+          <img src="images/brik.svg" alt="Illustration : Brik à l'œuf" width="300" height="200">
+          <h3>Brik à l'œuf</h3>
+          <p>Feuille croustillante, œuf, thon et persil.</p>
+          <p class="prix">6 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/couscous.svg" alt="Illustration : Couscous au poisson" width="300" height="200">
+          <h3>Couscous au poisson</h3>
+          <p>Semoule, poisson frais et légumes.</p>
+          <p class="prix">24 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/ojja.svg" alt="Illustration : Ojja merguez" width="300" height="200">
+          <h3>Ojja merguez</h3>
+          <p>Tomates, poivrons, œufs et merguez.</p>
+          <p class="prix">16 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/salade.svg" alt="Illustration : Salade méchouia" width="300" height="200">
+          <h3>Salade méchouia</h3>
+          <p>Poivrons et tomates grillés, huile d'olive.</p>
+          <p class="prix">8 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/makroud.svg" alt="Illustration : Makroud" width="300" height="200">
+          <h3>Makroud</h3>
+          <p>Semoule, dattes et miel.</p>
+          <p class="prix">7 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/the.svg" alt="Illustration : Thé à la menthe" width="300" height="200">
+          <h3>Thé à la menthe</h3>
+          <p>Servi avec des pignons.</p>
+          <p class="prix">5 DT</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Dar Yasmine est un restaurant imaginaire créé pour ce projet. Nous proposons des recettes
+        tunisiennes traditionnelles dans une ambiance familiale.</p>
+    </section>
+
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="name">
+        <label for="date">Date</label>
+        <input type="date" id="date">
+        <label for="personnes">Nombre de personnes (1 à 12)</label>
+        <input type="number" id="personnes" min="1" max="12">
+        <button type="submit" class="bouton">Réserver</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Horaires : mardi à dimanche, de 12h à 23h</p>
+    <p>Adresse fictive : 12 rue du Jasmin, Tunis - Tél. : 00 000 000</p>
+    <p><a href="../">Tous mes projets</a></p>
+  </footer>
+</body>
+</html>

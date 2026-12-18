@@ -1,0 +1,125 @@
+/* Pierre - Feuille - Ciseaux : style jeu, couleurs vives */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 1.5rem 1rem;
+  background: linear-gradient(135deg, #f97316, #ec4899);
+  color: #1f1235;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: white;
+}
+
+main {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border: 4px solid #1f1235;
+  border-radius: 1.5rem;
+  background-color: white;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  color: #be185d;
+  font-size: 1.8rem;
+}
+
+h2 {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+}
+
+button {
+  padding: 0.6rem 0.8rem;
+  border: none;
+  border-radius: 1rem;
+  background-color: #7c3aed;
+  color: white;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5b21b6;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Les 3 gros boutons de choix */
+.choix {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.choix button {
+  padding: 1.2rem 0.5rem;
+  font-size: 1.1rem;
+  transition: transform 0.2s;
+}
+
+.choix button:hover {
+  transform: scale(1.1) rotate(-3deg);
+}
+
+#resultat {
+  min-height: 3.2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.score {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  background-color: #fef3c7;
+  font-size: 1.2rem;
+}
+
+/* Chaque nouvelle manche apparaît avec une animation */
+ol {
+  list-style-position: inside;
+}
+
+ol li {
+  animation: apparition 0.4s;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateX(-2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+footer {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* Mobile : les boutons passent les uns sous les autres */
+@media (max-width: 26rem) {
+  .choix {
+    grid-template-columns: 1fr;
+  }
+}

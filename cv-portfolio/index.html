@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghofrane Saidi - CV</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <nav>
+    <a href="#presentation">Présentation</a>
+    <a href="#formation">Formation</a>
+    <a href="#experiences">Expériences</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="bouton-theme">Mode sombre</button>
+  </nav>
+
+  <header id="presentation">
+    <img src="images/photo.jpg" alt="Photo de Ghofrane Saidi" width="500" height="500">
+    <div>
+      <h1>Ghofrane Saidi</h1>
+      <p class="titre">Étudiante en Business Computing | Objectif : analyste en cybersécurité</p>
+      <p>Je m'intéresse aux technologies, aux systèmes d'information et à la cybersécurité.
+        Je suis curieuse, organisée et analytique.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="formation">
+      <h2>Formation</h2>
+      <div class="grille">
+        <article>
+          <h3>Business Computing</h3>
+          <p>ESEN Manouba : informatique, numérique et systèmes d'information.</p>
+        </article>
+        <article>
+          <h3>Certificat de français B1</h3>
+          <p>Bourguiba School.</p>
+        </article>
+        <article>
+          <h3>Langues</h3>
+          <p>Français B1+, Anglais B1+, Italien A1.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiences">
+      <h2>Expériences et engagement</h2>
+      <div class="grille">
+        <article>
+          <h3>Stage à la STB (juillet)</h3>
+          <p>Découverte d'un environnement professionnel dans le secteur bancaire.</p>
+        </article>
+        <article>
+          <h3>Stage à La Poste (juin)</h3>
+          <p>Découverte du fonctionnement d'une organisation de services.</p>
+        </article>
+        <article>
+          <h3>Croissant-Rouge tunisien</h3>
+          <p>Engagement associatif : esprit d'équipe et sens des responsabilités.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="competences">
+        <li>
+          <label for="html">HTML / CSS</label>
+          <progress id="html" max="100" value="0" data-niveau="70"></progress>
+        </li>
+        <li>
+          <label for="js">JavaScript</label>
+          <progress id="js" max="100" value="0" data-niveau="55"></progress>
+        </li>
+        <li>
+          <label for="php">PHP</label>
+          <progress id="php" max="100" value="0" data-niveau="45"></progress>
+        </li>
+        <li>
+          <label for="sql">SQL</label>
+          <progress id="sql" max="100" value="0" data-niveau="60"></progress>
+        </li>
+        <li>
+          <label for="algo">Algorithmique</label>
+          <progress id="algo" max="100" value="0" data-niveau="65"></progress>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grille">
+        <article>
+          <h3>Restaurant-Reservation</h3>
+          <p>Site de réservation avec formulaire et vérification des informations.</p>
+          <a href="https://github.com/ghofranesaidi-netizen/Restaurant-Reservation">Voir sur GitHub</a>
+        </article>
+        <article>
+          <h3>Transport-Tracking-Website</h3>
+          <p>Concept de suivi des transports publics avec des données d'exemple.</p>
+          <a href="https://github.com/ghofranesaidi-netizen/Transport-Tracking-Website">Voir sur GitHub</a>
+        </article>
+        <article>
+          <h3>Transport-Tracking</h3>
+          <p>Projet pour consulter la progression d'un colis.</p>
+          <a href="https://github.com/ghofranesaidi-netizen/Transport-Tracking">Voir sur GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <a href="https://www.linkedin.com/in/ghofrane-saidi-365670452">LinkedIn</a> |
+        <a href="https://github.com/ghofranesaidi-netizen">GitHub</a>
+      </p>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="name">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" autocomplete="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit">Vérifier et envoyer</button>
+        <p id="retour-formulaire" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ghofrane Saidi - 2026 | <a href="../">Tous mes projets</a></p>
+  </footer>
+
+  <button type="button" id="bouton-haut" hidden>Retour en haut</button>
+</body>
+</html>

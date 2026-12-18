@@ -1,0 +1,50 @@
+/* Page d'accueil : style sobre bleu et gris */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background-color: #eef2f7;
+  color: #1f2937;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background-color: #1d4ed8;
+  color: white;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+  color: #1d4ed8;
+}
+
+ul {
+  list-style: none;
+}
+
+li a {
+  display: block;
+  margin-top: 0.8rem;
+  padding: 1rem;
+  border-left: 0.4rem solid #1d4ed8;
+  border-radius: 0.5rem;
+  background-color: white;
+  color: #1f2937;
+  text-decoration: none;
+}
+
+li a:hover,
+li a:focus {
+  background-color: #dbeafe;
+}

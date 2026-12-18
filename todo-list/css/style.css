@@ -1,0 +1,123 @@
+/* To-Do List : style cahier, papier jaune et stylo bleu */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 1.5rem 1rem;
+  background-color: #fde68a;
+  color: #1e3a8a;
+  font-family: "Comic Sans MS", "Segoe Print", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #1e3a8a;
+}
+
+main {
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border: 2px solid #1e3a8a;
+  border-left: 1.5rem solid #dc2626;
+  background-color: #fffbeb;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+button,
+input {
+  padding: 0.6rem 0.8rem;
+  border: 2px solid #1e3a8a;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #1e3a8a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+}
+
+.ligne {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#saisie {
+  flex: 1;
+  min-width: 0;
+  background-color: white;
+}
+
+#erreur {
+  min-height: 1.6rem;
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+/* Boutons de filtre */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+nav button {
+  background-color: white;
+  color: #1e3a8a;
+}
+
+nav button.actif {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+/* Liste des tâches : lignes de cahier */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #93c5fd;
+}
+
+li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+li.terminee span {
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+#compteur {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 1rem;
+  text-align: center;
+}

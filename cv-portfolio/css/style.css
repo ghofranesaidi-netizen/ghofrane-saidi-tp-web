@@ -1,0 +1,226 @@
+/* CV / Portfolio : style professionnel, vert d'eau et ardoise */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #0f766e;
+}
+
+[hidden] {
+  display: none;
+}
+
+/* Barre de navigation */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem;
+  background-color: white;
+  border-bottom: 3px solid #0f766e;
+}
+
+nav a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #0f766e;
+}
+
+button {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 0.3rem;
+  background-color: #0f766e;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #115e59;
+}
+
+/* En-tête : photo + présentation */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 1rem;
+  background-color: #0f172a;
+  color: white;
+}
+
+header div {
+  max-width: 30rem;
+}
+
+header img {
+  width: 12rem;
+  height: 12rem;
+  border: 0.3rem solid #5eead4;
+  border-radius: 50%;
+}
+
+.titre {
+  color: #5eead4;
+  font-weight: bold;
+}
+
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  padding: 2rem 0;
+  scroll-margin-top: 5rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid #0f766e;
+  color: #0f766e;
+}
+
+/* Cartes en Grid */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+article {
+  padding: 1.2rem;
+  border-top: 4px solid #0f766e;
+  background-color: white;
+}
+
+article h3 {
+  margin-bottom: 0.4rem;
+}
+
+/* Barres de compétences */
+.competences {
+  list-style: none;
+}
+
+progress {
+  display: block;
+  width: 100%;
+  height: 1rem;
+  margin-bottom: 0.8rem;
+  accent-color: #0f766e;
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  max-width: 30rem;
+  margin-top: 1rem;
+}
+
+input,
+textarea {
+  padding: 0.6rem;
+  border: 1px solid #64748b;
+  border-radius: 0.3rem;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+#retour-formulaire {
+  min-height: 1.6rem;
+  font-weight: bold;
+}
+
+footer {
+  padding: 1.5rem;
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  color: #5eead4;
+}
+
+#bouton-haut {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+/* Mode sombre : même règles, autres couleurs */
+body.sombre {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+body.sombre nav {
+  background-color: #0f172a;
+}
+
+body.sombre nav a {
+  color: #e2e8f0;
+}
+
+body.sombre article {
+  background-color: #1e293b;
+}
+
+body.sombre h2,
+body.sombre a {
+  color: #5eead4;
+}
+
+body.sombre input,
+body.sombre textarea {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+/* Tablette puis mobile */
+@media (max-width: 50rem) {
+  .grille {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 34rem) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    text-align: center;
+  }
+}
